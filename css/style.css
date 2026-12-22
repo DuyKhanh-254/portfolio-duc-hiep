@@ -211,3 +211,8 @@ p { text-wrap: pretty; }
 .snd[aria-pressed="false"] { box-shadow: var(--bevel-in); background: var(--gray-l); color: var(--gray-d); }
 .snd[aria-pressed="false"] em { background: var(--gray-d); color: #fff; }
 @media (max-width: 40rem) { .snd b { display: none; } }
+
+/* chừa chỗ cho dấu tiếng Việt viết hoa (Ổ, Ạ, Ế…) để không dính dòng nhãn phía trên */
+.logo { padding-top: .32em; }
+.h2 { padding-top: .35em; }
+.lbl { margin-bottom: .6rem; }
